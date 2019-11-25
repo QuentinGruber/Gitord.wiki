@@ -15,4 +15,6 @@ You can then choose to add the bot to a server of which you are an administrator
 
 ### Retrieve the token from the bot
 
-Go to your bot page and copy the token of the bot, it will be used to connect to the bot via the API
+Go to your bot page and copy the token of the bot.
+
+Paste your token in "Discord_token" from auth.json

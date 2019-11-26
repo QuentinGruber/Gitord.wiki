@@ -10,6 +10,8 @@
 
 [Rules info](https://github.com/QuentinGruber/Kanban-Bot-Discord/wiki/Rules-info)
 
+[Config.json](https://github.com/QuentinGruber/Gitord/wiki/Config.json)
+
 ## Dev info
 
 **todo**

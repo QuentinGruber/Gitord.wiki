@@ -1,8 +1,8 @@
-| Rule name           | Description                                                                                                          | Type    |
-|---------------------|----------------------------------------------------------------------------------------------------------------------|---------|
-| IssuesNeedLabel     | All issue must have at least one label                                                                            | Boolean |
-| IssuesNeedAssignee  | All issue must have at least one assignee                                                                         | Boolean |
-| IssueMinimalBody    |  All issue description must have at least the minimum number of characters defined. Set it to 0 to disable this rule  | Range   |
-| PullNeedToFix       | All pull request must have to Fix/Close at least one issue                                                                | Boolean |
-| PullNeedAssigneeWIP | All pull request who are at "WIP" state must have at least one assignee                                           | Boolean |
-| AssignedIssueNeedMstone| All Assigned issue must have at least one Milestone                                          | Boolean |
+| Rule name               | Description                                                                                                         | Type    | Default state |   |
+|-------------------------|---------------------------------------------------------------------------------------------------------------------|---------|---------------|---|
+| IssuesNeedLabel         | All issue must have at least one label                                                                              | Boolean | true          |   |
+| IssuesNeedAssignee      | All issue must have at least one assignee                                                                           | Boolean | true          |   |
+| IssueMinimalBody        | All issue description must have at least the minimum number of characters defined. Set it to 0 to disable this rule | Range   | 20            |   |
+| PullNeedToFix           | All pull request must have to Fix/Close at least one issue                                                          | Boolean | true          |   |
+| PullNeedAssigneeWIP     | All pull request who are at "WIP" state must have at least one assignee                                             | Boolean | true          |   |
+| AssignedIssueNeedMstone | All Assigned issue must have at least one Milestone                                                                 | Boolean | false         |   |
